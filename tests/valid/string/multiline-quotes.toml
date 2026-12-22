@@ -24,3 +24,13 @@ Closing with five quotes
 four-quotes = """
 Closing with four quotes
 """"
+
+# A line-ending backslash trims up to the next non-whitespace character, which here
+# is a quote that belongs to the string.
+escaped-nl-five-quotes = """
+Closing with five quotes\
+"""""
+escaped-nl-four-quotes = """
+Closing with four quotes \
+
+  """"
